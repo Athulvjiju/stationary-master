@@ -1,0 +1,5 @@
+{
+  "name": "Stationary Shop Manager",
+  "description": "A mobile-first web app to manage daily sales, credit customers, product stock, and view reports for a small stationary shop. All data is stored locally in your browser.",
+  "requestFramePermissions": []
+}
